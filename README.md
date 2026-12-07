@@ -212,7 +212,6 @@ The detailed development notes are currently maintained in Turkish:
 - [07 — Problems and Solutions](docs/07-sorunlar-ve-cozumler.md)
 - [08 — Next Steps and Experiment Plan](docs/08-sonraki-adimlar-ve-deney-plani.md)
 - [09 — Dataset Attribution and License](docs/09-veri-atfi-ve-lisans.md)
-- [GitHub Upload Guide](GITHUB_YUKLEME_REHBERI.md)
 - [Scripts Guide](scripts/README.md)
 
 ---
