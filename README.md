@@ -216,4 +216,10 @@ The detailed development notes are currently maintained in Turkish:
 
 ---
 
-**Project status:** Dataset preparation and the initial training-pipeline smoke test are complete. Full training, final test evaluation and inference optimization are ongoing work and have not yet been completed.
+> Project status: Dataset preparation and bounding-box
+> annotation validation are complete. The first PatchCore
+> image-level anomaly detection baseline has been trained
+> and evaluated on a held-out test set. EfficientAD,
+> multi-model object detection benchmarks, architecture
+> improvements, and inference-performance profiling
+> are in progress.
